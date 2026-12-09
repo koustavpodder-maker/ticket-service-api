@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: org.example.service.TicketServiceImplTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.576 s -- in org.example.service.TicketServiceImplTest
